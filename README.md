@@ -1,6 +1,8 @@
 # ai-model-project
 ____Red Light Green Light – AI Powered 3D Game____
 A 3D AI-integrated game built using Python, OpenGL & PyGame
+ 
+ 
  ---------------------------Project Overview------------------------------
 This project is an advanced 3D implementation of the classic Red Light Green Light game enhanced with:
 •	Artificial Intelligence
